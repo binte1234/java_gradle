@@ -1,4 +1,4 @@
-FROM openjdk:21-jre-alpine
+FROM eclipse-temurin:21-jre-alpine
 EXPOSE 8080
 COPY ./build/libs/java-app-1.0-SNAPSHOT.jar /usr/app/
 WORKDIR /usr/app
